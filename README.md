@@ -8,7 +8,7 @@ A dependency-free static portfolio for [jacobnadal.dev](https://jacobnadal.dev),
 - `styles.css` — design tokens, responsive layout, and motion system
 - `script.js` — navigation, reveals, project rendering, contact form, and analytics
 - `projects.json` — portable copy of the project data in `script.js`
-- `JACOB_NADAL_RESUME_2025.pdf` — resume linked from the site
+- `JACOB_NADAL_RESUME.pdf` — resume linked from the site
 - `og.png` — social sharing preview
 - `manifest.json`, `robots.txt`, and `sitemap.xml` — installability and search metadata
 
